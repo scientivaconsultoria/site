@@ -211,6 +211,23 @@ footer{padding:18px 0}
 .appp{margin:0 0 16px}
 @media (max-width:560px){.appbox{flex-direction:column;padding:20px;gap:12px}}
 html{scroll-padding-top:84px}
+/* App compacto */
+.appbox{align-items:center;gap:16px;padding:16px 20px;border-radius:20px}
+.appic{width:44px;height:44px;border-radius:13px}.appic svg{width:22px;height:22px}
+.apptx h2{font-size:1.15rem;margin-bottom:2px}
+.apptx>p{margin:0 0 10px;font-size:.92rem}
+#app{padding-top:20px;padding-bottom:6px}
+@media (max-width:560px){.appbox{padding:16px;gap:10px;align-items:flex-start}}
+/* Como funciona compacto */
+.steps{grid-template-columns:repeat(4,1fr);gap:10px}
+.steps li{padding:46px 12px 12px 12px;line-height:1.4}
+.steps li::before{left:12px;top:10px;width:28px;height:28px;font-size:.85rem}
+.steps strong{font-size:.93rem;margin-bottom:2px}
+.steps span{font-size:.85rem}
+@media (max-width:700px){.steps{grid-template-columns:repeat(2,1fr)}}
+/* Fundo C: branco limpo + topo em degradê */
+:root{--bg:#ffffff;--tint:#EAF4EF;--tint2:#F6F9F7;--line:#e6ece8}
+@media not (prefers-color-scheme:dark){.hero{background:linear-gradient(135deg,#E3F2EA,#F4FAF6)}footer{background:#F1F6F3}}
 </style>
 </head>
 <body>
@@ -252,10 +269,9 @@ html{scroll-padding-top:84px}
 <div class="appbox">
 <div class="appic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4A1.5 1.5 0 0 0 19 19l-5-10V3"/><path d="M7.5 14h9"/></svg></div>
 <div class="apptx">
-<p class="appk">Novo · App gratuito para quem formula</p>
+<p class="appk">Grátis · App para quem formula</p>
 <h2>Lab Scientiva</h2>
-<p>O seu laboratório organizado em um só lugar, no celular ou no computador.</p>
-<div class="pills appp"><span>Fórmulas com custo e preço de venda</span><span>Ordem de produção com lote e validade</span><span>Controle de qualidade</span><span>Rótulos prontos para imprimir</span><span>Estoque e fornecedores</span><span>Registro de reclamações</span></div>
+<p>Biblioteca de substâncias, calculadora de fórmulas e controle de estoque por validade. No celular ou no computador.</p>
 <a class="btn" id="app-btn" href="https://scientivaconsultoria.github.io/lab/" target="_blank" rel="noopener">Abrir o app grátis</a>
 </div>
 </div>
@@ -321,10 +337,10 @@ if(ok(URL_PLANILHA)){fetch(URL_PLANILHA,{cache:"no-store"}).then(function(r){if(
 <div class="wrap">
 <h2>Como funciona</h2>
 <ol class="steps">
-<li><strong>Você me chama</strong><span>Por WhatsApp ou e-mail, descreva o que precisa. Respondo com escopo, prazo e valor.</span></li>
-<li><strong>Aprovação e pagamento</strong><span>Contrato simples e pagamento por Pix ou boleto.</span></li>
-<li><strong>Envio das informações</strong><span>Você preenche um formulário com os dados do produto ou envia seus documentos.</span></li>
-<li><strong>Entrega em arquivo</strong><span>Receba o documento pronto por e-mail, com uma rodada de ajustes inclusa.</span></li>
+<li><strong>Você me chama</strong><span>WhatsApp ou e-mail. Respondo com prazo e valor.</span></li>
+<li><strong>Aprova e paga</strong><span>Pix ou boleto, com contrato simples.</span></li>
+<li><strong>Envia os dados</strong><span>Por formulário ou com seus documentos.</span></li>
+<li><strong>Recebe o arquivo</strong><span>Por e-mail, com uma rodada de ajustes.</span></li>
 </ol>
 </div>
 </section>
